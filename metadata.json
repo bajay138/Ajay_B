@@ -1,0 +1,12 @@
+{
+  "name": "Remix SmartCare",
+  "description": "SmartCare - Healthier Today, Brighter Tomorrow. AI-powered healthcare companion with prescription analysis, health monitoring, smart reminders, assistive mode, and monthly checkup analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
